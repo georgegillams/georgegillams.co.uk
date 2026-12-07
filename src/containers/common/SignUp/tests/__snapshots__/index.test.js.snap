@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<SignUp /> should render correctly - index 1`] = `
 .c1 {
@@ -121,7 +121,7 @@ exports[`<SignUp /> should render correctly - index 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -130,7 +130,7 @@ exports[`<SignUp /> should render correctly - index 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -138,7 +138,7 @@ exports[`<SignUp /> should render correctly - index 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>
@@ -266,7 +266,7 @@ exports[`<SignUp /> should render correctly with initial state 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -275,7 +275,7 @@ exports[`<SignUp /> should render correctly with initial state 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -283,7 +283,7 @@ exports[`<SignUp /> should render correctly with initial state 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>
@@ -411,7 +411,7 @@ exports[`<SignUp /> should render correctly with signUpError 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -420,7 +420,7 @@ exports[`<SignUp /> should render correctly with signUpError 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -428,7 +428,7 @@ exports[`<SignUp /> should render correctly with signUpError 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>
@@ -556,7 +556,7 @@ exports[`<SignUp /> should render correctly with signUpResult 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -565,7 +565,7 @@ exports[`<SignUp /> should render correctly with signUpResult 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -573,7 +573,7 @@ exports[`<SignUp /> should render correctly with signUpResult 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>
@@ -701,7 +701,7 @@ exports[`<SignUp /> should render correctly with signingUp=true 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -710,7 +710,7 @@ exports[`<SignUp /> should render correctly with signingUp=true 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -718,7 +718,7 @@ exports[`<SignUp /> should render correctly with signingUp=true 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>

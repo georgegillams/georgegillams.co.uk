@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<BlogCard /> Should render correctly 1`] = `
 .c0 {
@@ -862,7 +862,7 @@ exports[`<BlogCard /> Should render correctly when deleted 1`] = `
                   >
                     <div
                       class="c21"
-                      style="margin-left: -0px;"
+                      style="margin-left: 0px;"
                     />
                   </div>
                 </div>
@@ -1461,7 +1461,7 @@ exports[`<BlogCard /> Should render correctly with all parameters supplied 1`] =
                   >
                     <div
                       class="c21"
-                      style="margin-left: -0px;"
+                      style="margin-left: 0px;"
                     />
                   </div>
                 </div>
@@ -2438,7 +2438,7 @@ exports[`<BlogsList /> Should render correctly 1`] = `
                       >
                         <div
                           class="c22"
-                          style="margin-left: -0px;"
+                          style="margin-left: 0px;"
                         />
                       </div>
                     </div>
@@ -2575,7 +2575,7 @@ exports[`<BlogsList /> Should render correctly 1`] = `
                       >
                         <div
                           class="c22"
-                          style="margin-left: -0px;"
+                          style="margin-left: 0px;"
                         />
                       </div>
                     </div>
@@ -3251,7 +3251,7 @@ exports[`<BlogsList /> Should render correctly with custom className 1`] = `
                       >
                         <div
                           class="c22"
-                          style="margin-left: -0px;"
+                          style="margin-left: 0px;"
                         />
                       </div>
                     </div>
@@ -3388,7 +3388,7 @@ exports[`<BlogsList /> Should render correctly with custom className 1`] = `
                       >
                         <div
                           class="c22"
-                          style="margin-left: -0px;"
+                          style="margin-left: 0px;"
                         />
                       </div>
                     </div>
@@ -4272,7 +4272,7 @@ exports[`<BlogsList /> Should render correctly with deleteBlog function 1`] = `
                       >
                         <div
                           class="c25"
-                          style="margin-left: -0px;"
+                          style="margin-left: 0px;"
                         />
                       </div>
                     </div>
@@ -4419,7 +4419,7 @@ exports[`<BlogsList /> Should render correctly with deleteBlog function 1`] = `
                       >
                         <div
                           class="c25"
-                          style="margin-left: -0px;"
+                          style="margin-left: 0px;"
                         />
                       </div>
                     </div>

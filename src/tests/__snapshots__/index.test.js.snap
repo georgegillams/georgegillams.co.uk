@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<HomePage /> should render correctly 1`] = `
 .c2 {
@@ -2218,7 +2218,7 @@ exports[`<HomePage /> should render correctly 1`] = `
                   alt="Amazon Web Services"
                   class="c66"
                   height="5"
-                  style="margin-top: .8rem; max-width: 2.9rem;"
+                  style="margin-top: 0.8rem; max-width: 2.9rem;"
                   width="8.28"
                 />
               </span>

@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`Analytics saga sendAnalytic actions Should call sendAnalytic.failure if an error is returned 1`] = `
 {
