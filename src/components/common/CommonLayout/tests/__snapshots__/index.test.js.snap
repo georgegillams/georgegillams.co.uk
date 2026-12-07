@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<Layout /> Should render correctly 1`] = `
 .c4 {
@@ -428,7 +428,7 @@ exports[`<Layout /> Should render correctly 1`] = `
                   alt="Amazon Web Services"
                   class="c13"
                   height="5"
-                  style="margin-top: .8rem; max-width: 2.9rem;"
+                  style="margin-top: 0.8rem; max-width: 2.9rem;"
                   width="8.28"
                 />
               </span>
@@ -981,7 +981,7 @@ exports[`<Layout /> Should render correctly with spread props 1`] = `
                   alt="Amazon Web Services"
                   class="c13"
                   height="5"
-                  style="margin-top: .8rem; max-width: 2.9rem;"
+                  style="margin-top: 0.8rem; max-width: 2.9rem;"
                   width="8.28"
                 />
               </span>

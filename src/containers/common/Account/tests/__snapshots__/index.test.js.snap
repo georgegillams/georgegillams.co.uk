@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<Account /> should render correctly - index 1`] = `
 .c0 {
@@ -104,7 +104,7 @@ exports[`<Account /> should render correctly - index 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -113,7 +113,7 @@ exports[`<Account /> should render correctly - index 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -121,7 +121,7 @@ exports[`<Account /> should render correctly - index 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>
@@ -2061,7 +2061,7 @@ exports[`<Account /> should render correctly with no user 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -2070,7 +2070,7 @@ exports[`<Account /> should render correctly with no user 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -2078,7 +2078,7 @@ exports[`<Account /> should render correctly with no user 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>

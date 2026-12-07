@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<AdminAnalytics /> should render correctly - index 1`] = `
 .c4 {
@@ -937,7 +937,7 @@ exports[`<AdminAnalytics /> should render correctly with loadError 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -946,7 +946,7 @@ exports[`<AdminAnalytics /> should render correctly with loadError 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -955,7 +955,7 @@ exports[`<AdminAnalytics /> should render correctly with loadError 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -964,7 +964,7 @@ exports[`<AdminAnalytics /> should render correctly with loadError 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -973,7 +973,7 @@ exports[`<AdminAnalytics /> should render correctly with loadError 1`] = `
     >
       <div
         class="c2"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>
