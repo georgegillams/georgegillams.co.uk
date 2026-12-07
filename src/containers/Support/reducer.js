@@ -1,4 +1,4 @@
-import produce from 'immer';
+import { produce } from 'immer';
 
 import { loadLinks, createLink, deleteLink } from './actions';
 

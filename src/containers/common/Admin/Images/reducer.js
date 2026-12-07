@@ -1,4 +1,4 @@
-import produce from 'immer';
+import { produce } from 'immer';
 
 import { loadImages, createImage, removeImage, downloadImagesZip } from './actions';
 
