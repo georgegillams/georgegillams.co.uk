@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<Photography /> should render correctly - index 1`] = `
 .c7 {
@@ -338,7 +338,7 @@ exports[`<Photography /> should render correctly - index 1`] = `
                 >
                   <div
                     class=""
-                    style="margin-left: -0px;"
+                    style="margin-left: 0px;"
                   />
                 </div>
               </div>
@@ -389,7 +389,7 @@ exports[`<Photography /> should render correctly - index 1`] = `
                 >
                   <div
                     class=""
-                    style="margin-left: -0px;"
+                    style="margin-left: 0px;"
                   />
                 </div>
               </div>
@@ -440,7 +440,7 @@ exports[`<Photography /> should render correctly - index 1`] = `
         >
           <div
             class=""
-            style="margin-left: -0px;"
+            style="margin-left: 0px;"
           />
         </div>
       </div>
@@ -860,7 +860,7 @@ exports[`<Photography /> should render correctly when loading 1`] = `
                 >
                   <div
                     class=""
-                    style="margin-left: -0px;"
+                    style="margin-left: 0px;"
                   />
                 </div>
               </div>
@@ -911,7 +911,7 @@ exports[`<Photography /> should render correctly when loading 1`] = `
                 >
                   <div
                     class=""
-                    style="margin-left: -0px;"
+                    style="margin-left: 0px;"
                   />
                 </div>
               </div>
@@ -962,7 +962,7 @@ exports[`<Photography /> should render correctly when loading 1`] = `
         >
           <div
             class=""
-            style="margin-left: -0px;"
+            style="margin-left: 0px;"
           />
         </div>
       </div>
@@ -1382,7 +1382,7 @@ exports[`<Photography /> should render correctly with initial state 1`] = `
                 >
                   <div
                     class=""
-                    style="margin-left: -0px;"
+                    style="margin-left: 0px;"
                   />
                 </div>
               </div>
@@ -1433,7 +1433,7 @@ exports[`<Photography /> should render correctly with initial state 1`] = `
                 >
                   <div
                     class=""
-                    style="margin-left: -0px;"
+                    style="margin-left: 0px;"
                   />
                 </div>
               </div>
@@ -1484,7 +1484,7 @@ exports[`<Photography /> should render correctly with initial state 1`] = `
         >
           <div
             class=""
-            style="margin-left: -0px;"
+            style="margin-left: 0px;"
           />
         </div>
       </div>
@@ -1904,7 +1904,7 @@ exports[`<Photography /> should render correctly with loadError 1`] = `
                 >
                   <div
                     class=""
-                    style="margin-left: -0px;"
+                    style="margin-left: 0px;"
                   />
                 </div>
               </div>
@@ -1955,7 +1955,7 @@ exports[`<Photography /> should render correctly with loadError 1`] = `
                 >
                   <div
                     class=""
-                    style="margin-left: -0px;"
+                    style="margin-left: 0px;"
                   />
                 </div>
               </div>
@@ -2006,7 +2006,7 @@ exports[`<Photography /> should render correctly with loadError 1`] = `
         >
           <div
             class=""
-            style="margin-left: -0px;"
+            style="margin-left: 0px;"
           />
         </div>
       </div>
@@ -2426,7 +2426,7 @@ exports[`<Photography /> should render correctly with photos 1`] = `
                 >
                   <div
                     class=""
-                    style="margin-left: -0px;"
+                    style="margin-left: 0px;"
                   />
                 </div>
               </div>
@@ -2477,7 +2477,7 @@ exports[`<Photography /> should render correctly with photos 1`] = `
                 >
                   <div
                     class=""
-                    style="margin-left: -0px;"
+                    style="margin-left: 0px;"
                   />
                 </div>
               </div>
@@ -2528,7 +2528,7 @@ exports[`<Photography /> should render correctly with photos 1`] = `
         >
           <div
             class=""
-            style="margin-left: -0px;"
+            style="margin-left: 0px;"
           />
         </div>
       </div>

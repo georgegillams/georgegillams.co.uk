@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<Support /> should render correctly - index 1`] = `
 .c2 {
@@ -258,7 +258,7 @@ exports[`<Support /> should render correctly - index 1`] = `
     >
       <div
         class="c8"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>
@@ -523,7 +523,7 @@ exports[`<Support /> should render correctly when loading 1`] = `
     >
       <div
         class="c8"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>
@@ -809,7 +809,7 @@ exports[`<Support /> should render correctly with admin 1`] = `
     >
       <div
         class="c8"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -1132,7 +1132,7 @@ exports[`<Support /> should render correctly with admin and createLinkError 1`] 
     >
       <div
         class="c8"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -1466,7 +1466,7 @@ exports[`<Support /> should render correctly with admin and deleteLinkError 1`] 
     >
       <div
         class="c8"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -1753,7 +1753,7 @@ exports[`<Support /> should render correctly with initial state 1`] = `
     >
       <div
         class="c8"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>
@@ -2458,7 +2458,7 @@ exports[`<Support /> should render correctly with loadError 1`] = `
     >
       <div
         class="c10"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>
