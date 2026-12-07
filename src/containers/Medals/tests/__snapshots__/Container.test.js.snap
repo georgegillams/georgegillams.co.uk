@@ -738,8 +738,8 @@ exports[`<Medals /> should render correctly 1`] = `
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c114 {
@@ -2175,10 +2175,6 @@ exports[`<Medals /> should render correctly 1`] = `
 }
 
 @media (prefers-color-scheme:dark) {
-
-}
-
-@media (prefers-color-scheme:dark) {
   .c123 {
     box-shadow: 0.44rem 0.44rem 1rem 0 #00000000;
   }
@@ -2197,10 +2193,6 @@ exports[`<Medals /> should render correctly 1`] = `
 }
 
 @media (prefers-color-scheme:dark) {
-
-}
-
-@media (prefers-color-scheme:dark) {
   .c127 {
     box-shadow: 0.44rem 0.44rem 1rem 0 #00000000;
   }
@@ -2216,10 +2208,6 @@ exports[`<Medals /> should render correctly 1`] = `
   .c129 {
     box-shadow: 0.44rem 0.44rem 1rem 0 #00000000;
   }
-}
-
-@media (prefers-color-scheme:dark) {
-
 }
 
 @media (prefers-color-scheme:dark) {
@@ -2253,17 +2241,9 @@ exports[`<Medals /> should render correctly 1`] = `
 }
 
 @media (prefers-color-scheme:dark) {
-
-}
-
-@media (prefers-color-scheme:dark) {
   .c136 {
     box-shadow: 0.44rem 0.44rem 1rem 0 #00000000;
   }
-}
-
-@media (prefers-color-scheme:dark) {
-
 }
 
 @media (prefers-color-scheme:dark) {
@@ -2285,17 +2265,9 @@ exports[`<Medals /> should render correctly 1`] = `
 }
 
 @media (prefers-color-scheme:dark) {
-
-}
-
-@media (prefers-color-scheme:dark) {
   .c140 {
     box-shadow: 0.44rem 0.44rem 1rem 0 #00000000;
   }
-}
-
-@media (prefers-color-scheme:dark) {
-
 }
 
 @media (prefers-color-scheme:dark) {
@@ -2305,17 +2277,9 @@ exports[`<Medals /> should render correctly 1`] = `
 }
 
 @media (prefers-color-scheme:dark) {
-
-}
-
-@media (prefers-color-scheme:dark) {
   .c143 {
     box-shadow: 0.44rem 0.44rem 1rem 0 #00000000;
   }
-}
-
-@media (prefers-color-scheme:dark) {
-
 }
 
 @media (prefers-color-scheme:dark) {
@@ -2325,17 +2289,9 @@ exports[`<Medals /> should render correctly 1`] = `
 }
 
 @media (prefers-color-scheme:dark) {
-
-}
-
-@media (prefers-color-scheme:dark) {
   .c146 {
     box-shadow: 0.44rem 0.44rem 1rem 0 #00000000;
   }
-}
-
-@media (prefers-color-scheme:dark) {
-
 }
 
 @media (prefers-color-scheme:dark) {
@@ -2345,17 +2301,9 @@ exports[`<Medals /> should render correctly 1`] = `
 }
 
 @media (prefers-color-scheme:dark) {
-
-}
-
-@media (prefers-color-scheme:dark) {
   .c148 {
     box-shadow: 0.44rem 0.44rem 1rem 0 #00000000;
   }
-}
-
-@media (prefers-color-scheme:dark) {
-
 }
 
 @media (min-width:32.25rem) {
@@ -2370,6 +2318,30 @@ exports[`<Medals /> should render correctly 1`] = `
   .c0 {
     padding-right: 2rem;
     padding-left: 2rem;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
   }
 }
 

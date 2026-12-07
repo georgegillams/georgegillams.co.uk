@@ -44,8 +44,8 @@ exports[`<Account /> should render correctly - index 1`] = `
   background-image: linear-gradient( 90deg,rgb(238,238,238),rgb(245,245,245),rgb(238,238,238) );
   background-repeat: no-repeat;
   background-size: 12.5rem 100%;
-  -webkit-animation: eflhBg 3.5s ease-in-out infinite;
-  animation: eflhBg 3.5s ease-in-out infinite;
+  -webkit-animation: k0 3.5s ease-in-out infinite;
+  animation: k0 3.5s ease-in-out infinite;
 }
 
 @media (min-width:50.25rem) {
@@ -70,6 +70,26 @@ exports[`<Account /> should render correctly - index 1`] = `
 @media (prefers-color-scheme:dark) {
   .c2 {
     background-image: linear-gradient( 90deg,rgb(17,17,17),rgb(50,50,50),rgb(17,17,17) );
+  }
+}
+
+@-webkit-keyframes k0 {
+  from {
+    left: -13rem;
+  }
+
+  to {
+    left: calc(100vw + 13rem);
+  }
+}
+
+@keyframes k0 {
+  from {
+    left: -13rem;
+  }
+
+  to {
+    left: calc(100vw + 13rem);
   }
 }
 
@@ -132,8 +152,8 @@ exports[`<Account /> should render correctly with initial state 1`] = `
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c5 {
@@ -351,6 +371,30 @@ exports[`<Account /> should render correctly with initial state 1`] = `
   .c8:disabled {
     background-color: #595959;
     color: #a9a9a9;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
   }
 }
 
@@ -420,8 +464,8 @@ exports[`<Account /> should render correctly with initial state 2`] = `
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c5 {
@@ -639,6 +683,30 @@ exports[`<Account /> should render correctly with initial state 2`] = `
   .c8:disabled {
     background-color: #595959;
     color: #a9a9a9;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
   }
 }
 
@@ -708,8 +776,8 @@ exports[`<Account /> should render correctly with logOutError 1`] = `
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c5 {
@@ -927,6 +995,30 @@ exports[`<Account /> should render correctly with logOutError 1`] = `
   .c8:disabled {
     background-color: #595959;
     color: #a9a9a9;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
   }
 }
 
@@ -996,8 +1088,8 @@ exports[`<Account /> should render correctly with logOutResult 1`] = `
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c5 {
@@ -1218,6 +1310,30 @@ exports[`<Account /> should render correctly with logOutResult 1`] = `
   }
 }
 
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
 <div>
   <div
     class="c0 page-containerstyles__StyledPageContainer-sc-19l7k4-0"
@@ -1284,8 +1400,8 @@ exports[`<Account /> should render correctly with loggingOut=true 1`] = `
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c11 {
@@ -1305,8 +1421,8 @@ exports[`<Account /> should render correctly with loggingOut=true 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1326,8 +1442,8 @@ exports[`<Account /> should render correctly with loggingOut=true 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1347,8 +1463,8 @@ exports[`<Account /> should render correctly with loggingOut=true 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1368,8 +1484,8 @@ exports[`<Account /> should render correctly with loggingOut=true 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1389,8 +1505,8 @@ exports[`<Account /> should render correctly with loggingOut=true 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1410,8 +1526,8 @@ exports[`<Account /> should render correctly with loggingOut=true 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1431,8 +1547,8 @@ exports[`<Account /> should render correctly with loggingOut=true 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1452,8 +1568,8 @@ exports[`<Account /> should render correctly with loggingOut=true 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1721,6 +1837,50 @@ exports[`<Account /> should render correctly with loggingOut=true 1`] = `
   }
 }
 
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@-webkit-keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
+  }
+}
+
+@keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
+  }
+}
+
 <div>
   <div
     class="c0 page-containerstyles__StyledPageContainer-sc-19l7k4-0"
@@ -1841,8 +2001,8 @@ exports[`<Account /> should render correctly with no user 1`] = `
   background-image: linear-gradient( 90deg,rgb(238,238,238),rgb(245,245,245),rgb(238,238,238) );
   background-repeat: no-repeat;
   background-size: 12.5rem 100%;
-  -webkit-animation: eflhBg 3.5s ease-in-out infinite;
-  animation: eflhBg 3.5s ease-in-out infinite;
+  -webkit-animation: k0 3.5s ease-in-out infinite;
+  animation: k0 3.5s ease-in-out infinite;
 }
 
 @media (min-width:50.25rem) {
@@ -1867,6 +2027,26 @@ exports[`<Account /> should render correctly with no user 1`] = `
 @media (prefers-color-scheme:dark) {
   .c2 {
     background-image: linear-gradient( 90deg,rgb(17,17,17),rgb(50,50,50),rgb(17,17,17) );
+  }
+}
+
+@-webkit-keyframes k0 {
+  from {
+    left: -13rem;
+  }
+
+  to {
+    left: calc(100vw + 13rem);
+  }
+}
+
+@keyframes k0 {
+  from {
+    left: -13rem;
+  }
+
+  to {
+    left: calc(100vw + 13rem);
   }
 }
 
@@ -1929,8 +2109,8 @@ exports[`<Account /> should render correctly with requestVerificationEmailError 
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c5 {
@@ -2148,6 +2328,30 @@ exports[`<Account /> should render correctly with requestVerificationEmailError 
   .c8:disabled {
     background-color: #595959;
     color: #a9a9a9;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
   }
 }
 
@@ -2217,8 +2421,8 @@ exports[`<Account /> should render correctly with requestVerificationEmailResult
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c5 {
@@ -2439,6 +2643,30 @@ exports[`<Account /> should render correctly with requestVerificationEmailResult
   }
 }
 
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
 <div>
   <div
     class="c0 page-containerstyles__StyledPageContainer-sc-19l7k4-0"
@@ -2505,8 +2733,8 @@ exports[`<Account /> should render correctly with requestingVerificationEmail=tr
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c9 {
@@ -2526,8 +2754,8 @@ exports[`<Account /> should render correctly with requestingVerificationEmail=tr
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -2547,8 +2775,8 @@ exports[`<Account /> should render correctly with requestingVerificationEmail=tr
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -2568,8 +2796,8 @@ exports[`<Account /> should render correctly with requestingVerificationEmail=tr
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -2589,8 +2817,8 @@ exports[`<Account /> should render correctly with requestingVerificationEmail=tr
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -2610,8 +2838,8 @@ exports[`<Account /> should render correctly with requestingVerificationEmail=tr
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -2631,8 +2859,8 @@ exports[`<Account /> should render correctly with requestingVerificationEmail=tr
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -2652,8 +2880,8 @@ exports[`<Account /> should render correctly with requestingVerificationEmail=tr
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -2673,8 +2901,8 @@ exports[`<Account /> should render correctly with requestingVerificationEmail=tr
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -2942,6 +3170,50 @@ exports[`<Account /> should render correctly with requestingVerificationEmail=tr
   }
 }
 
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@-webkit-keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
+  }
+}
+
+@keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
+  }
+}
+
 <div>
   <div
     class="c0 page-containerstyles__StyledPageContainer-sc-19l7k4-0"
@@ -3042,8 +3314,8 @@ exports[`<Account /> should render correctly with user with emailVerified=true 1
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c5 {
@@ -3166,6 +3438,30 @@ exports[`<Account /> should render correctly with user with emailVerified=true 1
   .c5:disabled {
     background-color: #595959;
     color: #a9a9a9;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
   }
 }
 

@@ -33,8 +33,8 @@ exports[`<AdminNavigation /> should render correctly - index 1`] = `
   background-image: linear-gradient( 90deg,rgb(238,238,238),rgb(245,245,245),rgb(238,238,238) );
   background-repeat: no-repeat;
   background-size: 12.5rem 100%;
-  -webkit-animation: eflhBg 3.5s ease-in-out infinite;
-  animation: eflhBg 3.5s ease-in-out infinite;
+  -webkit-animation: k0 3.5s ease-in-out infinite;
+  animation: k0 3.5s ease-in-out infinite;
 }
 
 .c2 {
@@ -68,6 +68,26 @@ exports[`<AdminNavigation /> should render correctly - index 1`] = `
 @media (prefers-color-scheme:dark) {
   .c1 {
     background-image: linear-gradient( 90deg,rgb(17,17,17),rgb(50,50,50),rgb(17,17,17) );
+  }
+}
+
+@-webkit-keyframes k0 {
+  from {
+    left: -13rem;
+  }
+
+  to {
+    left: calc(100vw + 13rem);
+  }
+}
+
+@keyframes k0 {
+  from {
+    left: -13rem;
+  }
+
+  to {
+    left: calc(100vw + 13rem);
   }
 }
 
@@ -133,8 +153,8 @@ exports[`<AdminNavigation /> should render correctly with admin user 1`] = `
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c5 {
@@ -370,6 +390,30 @@ exports[`<AdminNavigation /> should render correctly with admin user 1`] = `
   .c0 {
     padding-right: 2rem;
     padding-left: 2rem;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
   }
 }
 
@@ -683,8 +727,8 @@ exports[`<AdminNavigation /> should render correctly with auth error 1`] = `
   background-image: linear-gradient( 90deg,rgb(238,238,238),rgb(245,245,245),rgb(238,238,238) );
   background-repeat: no-repeat;
   background-size: 12.5rem 100%;
-  -webkit-animation: eflhBg 3.5s ease-in-out infinite;
-  animation: eflhBg 3.5s ease-in-out infinite;
+  -webkit-animation: k0 3.5s ease-in-out infinite;
+  animation: k0 3.5s ease-in-out infinite;
 }
 
 .c2 {
@@ -724,6 +768,26 @@ exports[`<AdminNavigation /> should render correctly with auth error 1`] = `
 @media (prefers-color-scheme:dark) {
   .c1 {
     background-image: linear-gradient( 90deg,rgb(17,17,17),rgb(50,50,50),rgb(17,17,17) );
+  }
+}
+
+@-webkit-keyframes k0 {
+  from {
+    left: -13rem;
+  }
+
+  to {
+    left: calc(100vw + 13rem);
+  }
+}
+
+@keyframes k0 {
+  from {
+    left: -13rem;
+  }
+
+  to {
+    left: calc(100vw + 13rem);
   }
 }
 
@@ -814,8 +878,8 @@ exports[`<AdminNavigation /> should render correctly with initial state 1`] = `
   background-image: linear-gradient( 90deg,rgb(238,238,238),rgb(245,245,245),rgb(238,238,238) );
   background-repeat: no-repeat;
   background-size: 12.5rem 100%;
-  -webkit-animation: eflhBg 3.5s ease-in-out infinite;
-  animation: eflhBg 3.5s ease-in-out infinite;
+  -webkit-animation: k0 3.5s ease-in-out infinite;
+  animation: k0 3.5s ease-in-out infinite;
 }
 
 .c2 {
@@ -849,6 +913,26 @@ exports[`<AdminNavigation /> should render correctly with initial state 1`] = `
 @media (prefers-color-scheme:dark) {
   .c1 {
     background-image: linear-gradient( 90deg,rgb(17,17,17),rgb(50,50,50),rgb(17,17,17) );
+  }
+}
+
+@-webkit-keyframes k0 {
+  from {
+    left: -13rem;
+  }
+
+  to {
+    left: calc(100vw + 13rem);
+  }
+}
+
+@keyframes k0 {
+  from {
+    left: -13rem;
+  }
+
+  to {
+    left: calc(100vw + 13rem);
   }
 }
 
