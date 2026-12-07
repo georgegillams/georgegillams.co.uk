@@ -149,8 +149,8 @@ exports[`<HomePage /> should render correctly 1`] = `
 }
 
 .c3 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c9 {
@@ -271,8 +271,8 @@ exports[`<HomePage /> should render correctly 1`] = `
   stroke-width: 1.5;
   stroke-linecap: round;
   stroke-opacity: 0.35;
-  -webkit-animation: eYOvIa 3s ease-in-out infinite;
-  animation: eYOvIa 3s ease-in-out infinite;
+  -webkit-animation: k1 3s ease-in-out infinite;
+  animation: k1 3s ease-in-out infinite;
 }
 
 .c18 line.signal-graph__edge--animated {
@@ -470,8 +470,8 @@ exports[`<HomePage /> should render correctly 1`] = `
 
 .c46 {
   position: absolute;
-  -webkit-animation: doIKbv 10s linear infinite;
-  animation: doIKbv 10s linear infinite;
+  -webkit-animation: k2 10s linear infinite;
+  animation: k2 10s linear infinite;
 }
 
 .c48 {
@@ -632,8 +632,8 @@ exports[`<HomePage /> should render correctly 1`] = `
 .c61:focus {
   -webkit-animation-duration: 0.4s;
   animation-duration: 0.4s;
-  -webkit-animation-name: cMFrpC;
-  animation-name: cMFrpC;
+  -webkit-animation-name: k3;
+  animation-name: k3;
 }
 
 .c62 {
@@ -1005,17 +1005,9 @@ exports[`<HomePage /> should render correctly 1`] = `
 }
 
 @media (min-width:50.25rem) {
-
-}
-
-@media (min-width:50.25rem) {
   .c20 {
     margin-top: 4rem;
   }
-}
-
-@media (min-width:50.25rem) {
-
 }
 
 @media (min-width:50.25rem) {
@@ -1072,6 +1064,118 @@ exports[`<HomePage /> should render correctly 1`] = `
   .c26:not(:disabled):active,
   .c26:not(:disabled):hover {
     box-shadow: 0.2rem 0.2rem 0.5rem 0 #00000000;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@-webkit-keyframes k1 {
+  0%, 100% {
+    stroke-opacity: 0.25;
+  }
+
+  50% {
+    stroke-opacity: 0.7;
+  }
+}
+
+@keyframes k1 {
+  0%, 100% {
+    stroke-opacity: 0.25;
+  }
+
+  50% {
+    stroke-opacity: 0.7;
+  }
+}
+
+@-webkit-keyframes k2 {
+  from {
+    -webkit-transform: rotate(-25deg) translate(6rem,-4rem);
+    -ms-transform: rotate(-25deg) translate(6rem,-4rem);
+    transform: rotate(-25deg) translate(6rem,-4rem);
+  }
+
+  to {
+    -webkit-transform: rotate(-25deg) translate(6rem,calc(-4rem - 50%));
+    -ms-transform: rotate(-25deg) translate(6rem,calc(-4rem - 50%));
+    transform: rotate(-25deg) translate(6rem,calc(-4rem - 50%));
+  }
+}
+
+@keyframes k2 {
+  from {
+    -webkit-transform: rotate(-25deg) translate(6rem,-4rem);
+    -ms-transform: rotate(-25deg) translate(6rem,-4rem);
+    transform: rotate(-25deg) translate(6rem,-4rem);
+  }
+
+  to {
+    -webkit-transform: rotate(-25deg) translate(6rem,calc(-4rem - 50%));
+    -ms-transform: rotate(-25deg) translate(6rem,calc(-4rem - 50%));
+    transform: rotate(-25deg) translate(6rem,calc(-4rem - 50%));
+  }
+}
+
+@-webkit-keyframes k3 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+@keyframes k3 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
   }
 }
 

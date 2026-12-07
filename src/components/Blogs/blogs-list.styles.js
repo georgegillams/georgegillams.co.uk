@@ -10,10 +10,12 @@ const cardStyles = props => css`
   margin-bottom: ${spacingLg};
   box-sizing: border-box;
 
-  ${props.withControls &&
-  css`
-    margin-bottom: 0.5rem;
-  `}
+  ${
+    props.withControls &&
+    css`
+      margin-bottom: 0.5rem;
+    `
+  }
 `;
 
 export const StyledFeatureCard = styled(FeatureCard)`

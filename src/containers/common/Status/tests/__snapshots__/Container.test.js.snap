@@ -42,8 +42,8 @@ exports[`<Status /> should render correctly 1`] = `
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c5 {
@@ -77,6 +77,30 @@ exports[`<Status /> should render correctly 1`] = `
 @media (prefers-color-scheme:dark) {
   .c6 {
     background-color: #740086;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
   }
 }
 

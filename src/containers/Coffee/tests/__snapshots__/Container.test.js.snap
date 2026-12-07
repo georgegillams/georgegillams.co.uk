@@ -80,8 +80,8 @@ exports[`<Coffee /> should render correctly 1`] = `
 }
 
 .c2 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c0 {
@@ -144,6 +144,30 @@ exports[`<Coffee /> should render correctly 1`] = `
   .c0 {
     padding-right: 2rem;
     padding-left: 2rem;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
   }
 }
 
