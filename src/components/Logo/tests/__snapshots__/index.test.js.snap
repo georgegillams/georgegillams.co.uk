@@ -50,8 +50,8 @@ exports[`<Logo /> Should render correctly 1`] = `
 .c1:focus {
   -webkit-animation-duration: 0.4s;
   animation-duration: 0.4s;
-  -webkit-animation-name: cMFrpC;
-  animation-name: cMFrpC;
+  -webkit-animation-name: k0;
+  animation-name: k0;
 }
 
 .c2 {
@@ -92,6 +92,46 @@ exports[`<Logo /> Should render correctly 1`] = `
 @media (prefers-color-scheme:dark) {
   .c2 {
     color: #ffffff;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+@keyframes k0 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
   }
 }
 
@@ -164,8 +204,8 @@ exports[`<Logo /> Should render correctly animated 1`] = `
 .c1:focus {
   -webkit-animation-duration: 0.4s;
   animation-duration: 0.4s;
-  -webkit-animation-name: cMFrpC;
-  animation-name: cMFrpC;
+  -webkit-animation-name: k0;
+  animation-name: k0;
 }
 
 .c2 {
@@ -206,6 +246,46 @@ exports[`<Logo /> Should render correctly animated 1`] = `
 @media (prefers-color-scheme:dark) {
   .c2 {
     color: #ffffff;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+@keyframes k0 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
   }
 }
 
@@ -278,8 +358,8 @@ exports[`<Logo /> Should render correctly pride 1`] = `
 .c1:focus {
   -webkit-animation-duration: 0.4s;
   animation-duration: 0.4s;
-  -webkit-animation-name: cMFrpC;
-  animation-name: cMFrpC;
+  -webkit-animation-name: k0;
+  animation-name: k0;
 }
 
 .c2 {
@@ -328,6 +408,46 @@ exports[`<Logo /> Should render correctly pride 1`] = `
     background-image: linear-gradient( to bottom right,rgb(136,65,136),rgb(136,65,136),rgb(136,65,136),rgb(126,60,173),rgb(56,56,192),rgb(47,177,47),rgb(216,216,0),rgb(209,136,1),rgb(209,28,28),rgb(209,28,28),rgb(209,28,28) );
     color: transparent;
     background-clip: text;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+@keyframes k0 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
   }
 }
 
@@ -400,8 +520,8 @@ exports[`<Logo /> Should render correctly with custom className 1`] = `
 .c1:focus {
   -webkit-animation-duration: 0.4s;
   animation-duration: 0.4s;
-  -webkit-animation-name: cMFrpC;
-  animation-name: cMFrpC;
+  -webkit-animation-name: k0;
+  animation-name: k0;
 }
 
 .c2 {
@@ -442,6 +562,46 @@ exports[`<Logo /> Should render correctly with custom className 1`] = `
 @media (prefers-color-scheme:dark) {
   .c2 {
     color: #ffffff;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+@keyframes k0 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
   }
 }
 

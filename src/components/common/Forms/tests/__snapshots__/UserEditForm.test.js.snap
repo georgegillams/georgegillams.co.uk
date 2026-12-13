@@ -641,10 +641,6 @@ exports[`<UserEditForm /> Should render correctly with admin controls shown 1`] 
 }
 
 @media (prefers-color-scheme:dark) {
-
-}
-
-@media (prefers-color-scheme:dark) {
   .c11 {
     color: #ffffff;
   }

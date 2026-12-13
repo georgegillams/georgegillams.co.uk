@@ -55,8 +55,8 @@ exports[`<Layout /> Should render correctly 1`] = `
 .c6:focus {
   -webkit-animation-duration: 0.4s;
   animation-duration: 0.4s;
-  -webkit-animation-name: cMFrpC;
-  animation-name: cMFrpC;
+  -webkit-animation-name: k0;
+  animation-name: k0;
 }
 
 .c7 {
@@ -292,6 +292,46 @@ exports[`<Layout /> Should render correctly 1`] = `
   .c3 {
     border-top: solid #44aeff 0.15rem;
     background-color: #050d1b;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+@keyframes k0 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
   }
 }
 
@@ -568,8 +608,8 @@ exports[`<Layout /> Should render correctly with spread props 1`] = `
 .c6:focus {
   -webkit-animation-duration: 0.4s;
   animation-duration: 0.4s;
-  -webkit-animation-name: cMFrpC;
-  animation-name: cMFrpC;
+  -webkit-animation-name: k0;
+  animation-name: k0;
 }
 
 .c7 {
@@ -805,6 +845,46 @@ exports[`<Layout /> Should render correctly with spread props 1`] = `
   .c3 {
     border-top: solid #44aeff 0.15rem;
     background-color: #050d1b;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+@keyframes k0 {
+  0% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
   }
 }
 

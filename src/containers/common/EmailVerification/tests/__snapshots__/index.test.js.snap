@@ -12,8 +12,8 @@ exports[`<EmailVerification /> should render correctly - index 1`] = `
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c0 {
@@ -47,8 +47,8 @@ exports[`<EmailVerification /> should render correctly - index 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -75,8 +75,8 @@ exports[`<EmailVerification /> should render correctly - index 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -103,8 +103,8 @@ exports[`<EmailVerification /> should render correctly - index 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -131,8 +131,8 @@ exports[`<EmailVerification /> should render correctly - index 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -159,8 +159,8 @@ exports[`<EmailVerification /> should render correctly - index 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -187,8 +187,8 @@ exports[`<EmailVerification /> should render correctly - index 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -215,8 +215,8 @@ exports[`<EmailVerification /> should render correctly - index 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -243,8 +243,8 @@ exports[`<EmailVerification /> should render correctly - index 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -272,6 +272,50 @@ exports[`<EmailVerification /> should render correctly - index 1`] = `
 @media (prefers-color-scheme:dark) {
   .c4 {
     color: #ffffff;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@-webkit-keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
+  }
+}
+
+@keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
   }
 }
 
@@ -333,8 +377,8 @@ exports[`<EmailVerification /> should render correctly with initial state 1`] = 
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c0 {
@@ -368,8 +412,8 @@ exports[`<EmailVerification /> should render correctly with initial state 1`] = 
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -396,8 +440,8 @@ exports[`<EmailVerification /> should render correctly with initial state 1`] = 
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -424,8 +468,8 @@ exports[`<EmailVerification /> should render correctly with initial state 1`] = 
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -452,8 +496,8 @@ exports[`<EmailVerification /> should render correctly with initial state 1`] = 
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -480,8 +524,8 @@ exports[`<EmailVerification /> should render correctly with initial state 1`] = 
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -508,8 +552,8 @@ exports[`<EmailVerification /> should render correctly with initial state 1`] = 
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -536,8 +580,8 @@ exports[`<EmailVerification /> should render correctly with initial state 1`] = 
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -564,8 +608,8 @@ exports[`<EmailVerification /> should render correctly with initial state 1`] = 
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -593,6 +637,50 @@ exports[`<EmailVerification /> should render correctly with initial state 1`] = 
 @media (prefers-color-scheme:dark) {
   .c4 {
     color: #ffffff;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@-webkit-keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
+  }
+}
+
+@keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
   }
 }
 
@@ -654,8 +742,8 @@ exports[`<EmailVerification /> should render correctly with user 1`] = `
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c4 {
@@ -701,8 +789,8 @@ exports[`<EmailVerification /> should render correctly with user 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -729,8 +817,8 @@ exports[`<EmailVerification /> should render correctly with user 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -757,8 +845,8 @@ exports[`<EmailVerification /> should render correctly with user 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -785,8 +873,8 @@ exports[`<EmailVerification /> should render correctly with user 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -813,8 +901,8 @@ exports[`<EmailVerification /> should render correctly with user 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -841,8 +929,8 @@ exports[`<EmailVerification /> should render correctly with user 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -869,8 +957,8 @@ exports[`<EmailVerification /> should render correctly with user 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -897,8 +985,8 @@ exports[`<EmailVerification /> should render correctly with user 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -926,6 +1014,50 @@ exports[`<EmailVerification /> should render correctly with user 1`] = `
 @media (prefers-color-scheme:dark) {
   .c5 {
     color: #ffffff;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@-webkit-keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
+  }
+}
+
+@keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
   }
 }
 
@@ -992,8 +1124,8 @@ exports[`<EmailVerification /> should render correctly with verifyError 1`] = `
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c13 {
@@ -1044,8 +1176,8 @@ exports[`<EmailVerification /> should render correctly with verifyError 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1072,8 +1204,8 @@ exports[`<EmailVerification /> should render correctly with verifyError 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1100,8 +1232,8 @@ exports[`<EmailVerification /> should render correctly with verifyError 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1128,8 +1260,8 @@ exports[`<EmailVerification /> should render correctly with verifyError 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1156,8 +1288,8 @@ exports[`<EmailVerification /> should render correctly with verifyError 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1184,8 +1316,8 @@ exports[`<EmailVerification /> should render correctly with verifyError 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1212,8 +1344,8 @@ exports[`<EmailVerification /> should render correctly with verifyError 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1240,8 +1372,8 @@ exports[`<EmailVerification /> should render correctly with verifyError 1`] = `
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1276,6 +1408,50 @@ exports[`<EmailVerification /> should render correctly with verifyError 1`] = `
 @media (prefers-color-scheme:dark) {
   .c4 {
     color: #ffffff;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@-webkit-keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
+  }
+}
+
+@keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
   }
 }
 
@@ -1348,8 +1524,8 @@ exports[`<EmailVerification /> should render correctly with verifying=true 1`] =
 }
 
 .c1 {
-  -webkit-animation: eTsntO 0.4s ease-in-out;
-  animation: eTsntO 0.4s ease-in-out;
+  -webkit-animation: k0 0.4s ease-in-out;
+  animation: k0 0.4s ease-in-out;
 }
 
 .c0 {
@@ -1383,8 +1559,8 @@ exports[`<EmailVerification /> should render correctly with verifying=true 1`] =
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1411,8 +1587,8 @@ exports[`<EmailVerification /> should render correctly with verifying=true 1`] =
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1439,8 +1615,8 @@ exports[`<EmailVerification /> should render correctly with verifying=true 1`] =
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1467,8 +1643,8 @@ exports[`<EmailVerification /> should render correctly with verifying=true 1`] =
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1495,8 +1671,8 @@ exports[`<EmailVerification /> should render correctly with verifying=true 1`] =
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1523,8 +1699,8 @@ exports[`<EmailVerification /> should render correctly with verifying=true 1`] =
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1551,8 +1727,8 @@ exports[`<EmailVerification /> should render correctly with verifying=true 1`] =
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1579,8 +1755,8 @@ exports[`<EmailVerification /> should render correctly with verifying=true 1`] =
   border-radius: 1rem;
   background-color: transparent;
   background-color: currentColor;
-  -webkit-animation: dJmicz 0.8s infinite linear;
-  animation: dJmicz 0.8s infinite linear;
+  -webkit-animation: k1 0.8s infinite linear;
+  animation: k1 0.8s infinite linear;
   -webkit-transform-origin: center -0.16rem;
   -ms-transform-origin: center -0.16rem;
   transform-origin: center -0.16rem;
@@ -1608,6 +1784,50 @@ exports[`<EmailVerification /> should render correctly with verifying=true 1`] =
 @media (prefers-color-scheme:dark) {
   .c4 {
     color: #ffffff;
+  }
+}
+
+@-webkit-keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@keyframes k0 {
+  0% {
+    opacity: 0.01;
+    padding-top: 4rem;
+  }
+
+  100% {
+    opacity: 1;
+    padding-top: 0;
+  }
+}
+
+@-webkit-keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
+  }
+}
+
+@keyframes k1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
   }
 }
 

@@ -296,10 +296,6 @@ exports[`<BlogForm /> Should render correctly 1`] = `
 }
 
 @media (prefers-color-scheme:dark) {
-
-}
-
-@media (prefers-color-scheme:dark) {
   .c11 {
     color: #ffffff;
   }
@@ -961,10 +957,6 @@ exports[`<BlogForm /> Should render correctly with no blog id 1`] = `
     color: #ffffff;
     fill: #ffffff;
   }
-}
-
-@media (prefers-color-scheme:dark) {
-
 }
 
 @media (prefers-color-scheme:dark) {
