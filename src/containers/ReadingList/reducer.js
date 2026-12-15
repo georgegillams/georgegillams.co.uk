@@ -1,4 +1,4 @@
-import produce from 'immer';
+import { produce } from 'immer';
 
 import { loadBooks, deleteBook, updateBook, createBook, setHighlightedBook } from './actions';
 

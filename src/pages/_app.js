@@ -13,13 +13,9 @@ import appConfig from 'helpers/appConfig';
 import Navigation from 'containers/NavigationBarWrapper';
 import AppWrapper from 'components/common/AppWrapper';
 import SkipLink from '@george-gillams/components/skip-link';
-import { enableES5 } from 'immer';
 
 import GlobalCSS from 'global.styles';
 import ErrorBoundary from 'components/ErrorBoundary';
-
-// Ensures that `immer` will work inside Internet Explorer
-enableES5();
 
 class Srr extends App {
   render() {
