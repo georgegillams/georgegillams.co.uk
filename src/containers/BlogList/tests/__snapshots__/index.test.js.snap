@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<BlogList /> should render correctly - index 1`] = `
 .c5 {
@@ -191,7 +191,7 @@ exports[`<BlogList /> should render correctly - index 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -199,7 +199,7 @@ exports[`<BlogList /> should render correctly - index 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -207,7 +207,7 @@ exports[`<BlogList /> should render correctly - index 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -215,7 +215,7 @@ exports[`<BlogList /> should render correctly - index 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -223,7 +223,7 @@ exports[`<BlogList /> should render correctly - index 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>
@@ -713,7 +713,7 @@ exports[`<BlogList /> should render correctly authenticated with blogs 1`] = `
                             >
                               <div
                                 class="c3"
-                                style="margin-left: -0px;"
+                                style="margin-left: 0px;"
                               />
                             </div>
                           </div>
@@ -860,7 +860,7 @@ exports[`<BlogList /> should render correctly authenticated with blogs 1`] = `
                             >
                               <div
                                 class="c3"
-                                style="margin-left: -0px;"
+                                style="margin-left: 0px;"
                               />
                             </div>
                           </div>
@@ -1186,7 +1186,7 @@ exports[`<BlogList /> should render correctly with blog load error 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -1194,7 +1194,7 @@ exports[`<BlogList /> should render correctly with blog load error 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -1202,7 +1202,7 @@ exports[`<BlogList /> should render correctly with blog load error 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -1210,7 +1210,7 @@ exports[`<BlogList /> should render correctly with blog load error 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -1218,7 +1218,7 @@ exports[`<BlogList /> should render correctly with blog load error 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -1674,7 +1674,7 @@ exports[`<BlogList /> should render correctly with blogs 1`] = `
                             >
                               <div
                                 class="c3"
-                                style="margin-left: -0px;"
+                                style="margin-left: 0px;"
                               />
                             </div>
                           </div>
@@ -1811,7 +1811,7 @@ exports[`<BlogList /> should render correctly with blogs 1`] = `
                             >
                               <div
                                 class="c3"
-                                style="margin-left: -0px;"
+                                style="margin-left: 0px;"
                               />
                             </div>
                           </div>
@@ -2122,7 +2122,7 @@ exports[`<BlogList /> should render correctly with initial state 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -2130,7 +2130,7 @@ exports[`<BlogList /> should render correctly with initial state 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -2138,7 +2138,7 @@ exports[`<BlogList /> should render correctly with initial state 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -2146,7 +2146,7 @@ exports[`<BlogList /> should render correctly with initial state 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
     <div
@@ -2154,7 +2154,7 @@ exports[`<BlogList /> should render correctly with initial state 1`] = `
     >
       <div
         class="c1"
-        style="margin-left: -0px;"
+        style="margin-left: 0px;"
       />
     </div>
   </div>
@@ -2600,7 +2600,7 @@ exports[`<BlogList /> should render correctly with ssrBlogs 1`] = `
                             >
                               <div
                                 class="c3"
-                                style="margin-left: -0px;"
+                                style="margin-left: 0px;"
                               />
                             </div>
                           </div>
@@ -2737,7 +2737,7 @@ exports[`<BlogList /> should render correctly with ssrBlogs 1`] = `
                             >
                               <div
                                 class="c3"
-                                style="margin-left: -0px;"
+                                style="margin-left: 0px;"
                               />
                             </div>
                           </div>
