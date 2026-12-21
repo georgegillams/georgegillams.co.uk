@@ -395,6 +395,13 @@ const RunningMedals = [
     year: '2025',
     stravaId: '13640778020',
   },
+  {
+    background: '#0B2545',
+    foreground: 'white',
+    title: 'Lighthouse Race',
+    year: '2026',
+    stravaId: '21363873001',
+  },
 ];
 
 const TrekMedals = [
